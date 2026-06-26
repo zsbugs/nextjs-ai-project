@@ -1,9 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: #FAFAFA;
+  background: #fafafa;
   color: #171717;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.material-shadow {
+  box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.06), 
+              0 4px 6px -1px rgba(0, 0, 0, 0.03);
+}
+
+.material-shadow-hover {
+  box-shadow: 0 8px 10px -1px rgba(0, 0, 0, 0.08), 
+              0 4px 18px -1px rgba(0, 0, 0, 0.06);
 }
